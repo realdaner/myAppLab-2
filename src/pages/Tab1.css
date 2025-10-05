@@ -1,0 +1,33 @@
+/* Give padding and nice layout for main content */
+.ion-padding {
+  text-align: center;
+}
+
+/* Style for menu header */
+ion-title {
+  font-weight: 600;
+}
+
+/* Menu list spacing */
+ion-list-header {
+  margin-bottom: 8px;
+}
+
+/* Highlight menu items on hover */
+ion-item:hover {
+  background-color: #f2f2f2;
+  transition: 0.2s;
+}
+
+/* Page title style */
+h1 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Paragraph style */
+p {
+  font-size: 1rem;
+  color: #555;
+}
